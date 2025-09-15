@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".pages.MainActivity"
+    android:background="@color/indigo"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:background="@color/lightPurple"
+        >
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Flashquiz"
+            android:layout_weight="1"
+            android:textSize="40sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:gravity="center_vertical"
+            android:paddingLeft="20dp"
+            />
+
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/flashTitle"
+        android:text=""
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:textSize="15sp"
+        android:textAlignment="center"
+        android:paddingTop="20dp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/hollow_rect"
+            android:padding="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/questionView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="13sp"
+                android:textColor="@color/white"
+                />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="20dp"/>
+
+
+        </LinearLayout>
+        
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/hollow_rect"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                >
+
+                <RadioGroup
+                    android:id="@+id/radioGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="10dp">
+
+                    <RadioButton
+                        android:id="@+id/choiceA"
+                        android:layout_width="280dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/hollow_rect"
+                        android:layout_marginBottom="5dp"/>
+
+
+                    <RadioButton
+                        android:id="@+id/choiceB"
+                        android:layout_width="280dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/hollow_rect"
+                        android:layout_marginBottom="5dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choiceC"
+                        android:layout_width="280dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/hollow_rect"
+                        android:layout_marginBottom="5dp"/>
+
+
+
+                    <RadioButton
+                        android:id="@+id/choiceD"
+                        android:layout_width="280dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/hollow_rect"
+                        android:layout_marginBottom="5dp"/>
+
+
+                </RadioGroup>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                >
+                
+                <Button
+                    android:id="@+id/submitAnsBtn"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:background="@drawable/flash_button"
+                    android:text="Submit"
+                    android:textSize="13sp"
+                    android:textColor="@color/white"
+                    />
+
+                <Space
+                    android:layout_width="100dp"
+                    android:layout_height="30dp"/>
+
+                <Button
+                    android:id="@+id/nextBtn"
+                    android:layout_width="80dp"
+                    android:layout_height="50dp"
+                    android:background="@drawable/next_button"
+                    android:text="Next"
+                    android:textColor="@color/white"
+                    android:textSize="13sp"
+                    />
+
+            </LinearLayout>
+        </LinearLayout>
+        
+        
+    </LinearLayout>
+
+</LinearLayout>
